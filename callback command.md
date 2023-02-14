@@ -2,6 +2,12 @@ UniMenu uses string commands from a dict / config.
 But several apps support passing callbacks directly to the menu.
 This can be usefull when dynamically creating a menu.
 
+## Setup env
+convenience code: if you don't have unimenu setup in your environment, you can append your unimenu repo path to the system Path, before running below sample code
+```python
+import sys
+sys.path.append(r"C:\Users\hanne\OneDrive\Documents\repos\openmenu")
+```
 ## Creating a menu from a string command
 ```python
 import unimenu
@@ -32,3 +38,5 @@ menu_node.children = [action_node]
 node = menu_node.setup()
 ```
 
+> [!NOTE]
+> Some apps (e.g. Blender) pass an argument to the command it tries to run. Adding `*args` to the function fixes this.

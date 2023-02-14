@@ -8,7 +8,6 @@ Great for creating menu configs that are shared between applications. E.g. in a 
 - ✅ Implemented
 - 🛠️ To implement
 - [ ] Not investigated yet
-- [x] 
 
 | App               | Icon | Separator | Labeled separator    | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
 | ----------------- | ---- | --------- | --- | ---------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------- |
