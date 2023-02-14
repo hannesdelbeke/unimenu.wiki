@@ -127,8 +127,12 @@
             "id": "e4fbf73482d4d465",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "menu-features/features overview.md",
+                "mode": "source",
+                "source": false
+              }
             }
           }
         ],
@@ -198,6 +202,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "menu-features/features overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -214,6 +219,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "menu-features/features overview.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -235,7 +241,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {}
+              "state": {
+                "file": "menu-features/features overview.md"
+              }
             }
           },
           {
@@ -264,8 +272,9 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "e4fbf73482d4d465",
+  "active": "83055766a1de11b3",
   "lastOpenFiles": [
+    "Home.md",
     "menu-features/features overview.md",
     "menu-features/callback command.md",
     "menu-features/Separator.md",
@@ -274,7 +283,6 @@
     "other/compatibility.md",
     "_Footer.md",
     "Applications/Blender.md",
-    "Home.md",
     "other/Vision.md"
   ]
 }
