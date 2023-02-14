@@ -1,4 +1,4 @@
-every item can have several attributes.
+every menu item can have several attributes.
 The core attributes are **label** and **command**
 
 ## Attributes
@@ -40,3 +40,23 @@ The core attributes are **label** and **command**
 - checkbox, e.g. Krita
 - shortcuts - Krita
 - option button, e.g. maya
+
+## Config
+This sample shows of all attributes in use. Checkout the samples in the UniMenu repo for more configs.
+```YAML
+parent MainWindow
+"label": "UniMenu",
+"items": [
+	{
+		"label": "Item 1",
+		"command": "print('Item 1')",
+		"icon": "QUESTION.png",
+		"tooltip": "you can read this when you hover over me"
+	},
+	{
+		"separator": 1,
+		"label": "labeled separator",
+	},
+    ]
+}
+```
