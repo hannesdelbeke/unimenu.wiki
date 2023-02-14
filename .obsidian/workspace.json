@@ -117,7 +117,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Applications/Blender.md",
                 "mode": "source",
                 "source": false
               }
@@ -190,7 +190,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Applications/Blender.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -207,7 +207,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Applications/Blender.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -230,7 +230,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Applications/Blender.md"
               }
             }
           },
@@ -262,15 +262,15 @@
   },
   "active": "b6ddc0fb86b76882",
   "lastOpenFiles": [
+    "Home.md",
+    "Applications/Blender.md",
+    "Vision.md",
     "Alternatives.md",
     "_Sidebar.md",
-    "Home.md",
-    "menu-features/features overview.md",
     "menu-features/Separator.md",
+    "menu-features/features overview.md",
     "menu-features/callback command.md",
-    "Applications/Blender.md",
-    "Applications/Unreal.md",
-    "Applications/Supported-applications.md",
-    "Applications/Substance Painter.md"
+    "Dev-docs/Architecture.md",
+    "Applications/Unreal.md"
   ]
 }

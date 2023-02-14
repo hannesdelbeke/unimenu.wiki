@@ -1,4 +1,4 @@
-Alternative solutions, similar to unimenu.
+Alternative solutions, similar to UniMenu.
 If you find any others, please share them.
 They can be a source of inspiration.
 

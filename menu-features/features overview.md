@@ -15,7 +15,7 @@ The core attributes are **label** and **command**
 
 
 ## App feature overview
-- ❌ Not easily supported ( with current unimenu implementation )
+- ❌ Not easily supported ( with current UniMenu implementation )
 - ✅ Implemented
 - 🛠️ To implement
 - [ ] Not investigated yet

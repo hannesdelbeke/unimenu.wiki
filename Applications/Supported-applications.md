@@ -3,6 +3,6 @@
 - Blender
 - Krita
 - Marmoset
-- Qt (Pyside PyQt)
+- Qt (PySide PyQt)
 - Substance Painter
 - Marmoset
