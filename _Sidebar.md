@@ -1,3 +1,4 @@
+[[Home]]
 - Applications
 	- [[Blender]]
 	- [[Krita]]
@@ -6,5 +7,10 @@
 	- [[Maya]]
 	- [[Qt]]
 	- [[Substance Painter]]
-	Dev Docs
-	- 
+- Dev Docs
+	- [[Architecture]]
+- Features
+	- [[callback command]]
+	- [[Separator]]
+- [[Alternatives]]
+- [[Vision]]
