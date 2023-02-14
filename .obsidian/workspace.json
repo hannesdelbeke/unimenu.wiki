@@ -105,7 +105,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Applications/Substance Painter.md",
                 "mode": "source",
                 "source": true
               }
@@ -178,7 +178,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Applications/Substance Painter.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -195,7 +195,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Applications/Substance Painter.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -218,7 +218,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "menu-features/features overview.md"
+                "file": "Applications/Substance Painter.md"
               }
             }
           },
@@ -250,15 +250,15 @@
   },
   "active": "16506bb3cddf9602",
   "lastOpenFiles": [
+    "Applications/Marmoset.md",
+    "Alternatives.md",
+    "_Sidebar.md",
+    "Home.md",
+    "Vision.md",
+    "menu-features/features overview.md",
     "menu-features/callback command.md",
     "menu-features/Untitled.md",
-    "menu-features/features overview.md",
-    "Home.md",
-    "_Sidebar.md",
     "Applications/Substance Painter.md",
-    "Dev-docs/Architecture.md",
-    "menu-features/Separator.md",
-    "Alternatives.md",
-    "Vision.md"
+    "Dev-docs/Architecture.md"
   ]
 }
