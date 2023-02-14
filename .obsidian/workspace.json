@@ -13,13 +13,38 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "callback command.md",
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "1db3e196ef4a0546",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "testfolder/testnote1.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "1f6f547585040eab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "testfolder/testnote2.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -85,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "callback command.md",
+                "file": "testfolder/testnote2.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "callback command.md",
+                "file": "testfolder/testnote2.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "callback command.md"
+                "file": "testfolder/testnote2.md"
               }
             }
           },
@@ -155,17 +180,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "00f9402968b67e51",
+  "active": "1f6f547585040eab",
   "lastOpenFiles": [
+    "testfolder/testnote1.md",
     "Home.md",
     "callback command.md",
+    "Separator.md",
     "Blender.md",
     "Krita.md",
     "Substance Painter.md",
     "Qt.md",
     "Maya.md",
-    "Max.md",
-    "Marmoset.md",
-    "Test.md"
+    "Max.md"
   ]
 }

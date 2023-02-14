@@ -38,5 +38,4 @@ menu_node.children = [action_node]
 node = menu_node.setup()
 ```
 
-> [!NOTE]
 > Some apps (e.g. Blender) pass an argument to the command it tries to run. Adding `*args` to the function fixes this.
