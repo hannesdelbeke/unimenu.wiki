@@ -38,4 +38,5 @@ menu_node.children = [action_node]
 node = menu_node.setup()
 ```
 
-> Some apps (e.g. Blender) pass an argument to the command it tries to run. Adding `*args` to the function fixes this.
+- Some apps (e.g. Blender) pass an argument to the command it tries to run. Adding `*args` to the function fixes any errors.
+- not all apps support callback, e.g. Max currently doesn't

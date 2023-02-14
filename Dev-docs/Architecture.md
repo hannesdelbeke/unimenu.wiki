@@ -1,7 +1,4 @@
-Explain basic architecture, in case you want to contribute to the code.
-
-Feel free to make a PR for the wiki too. Not sure yet on the process for this, might need to setup a mirror repo.
-
+Explain the basic architecture for people who want to contribute to the code.
 
 #### `unimenu.dccs._abstract.py`
 
@@ -10,7 +7,8 @@ It represents a node in the menu hierachy.
 
 `MenuNodeAbstract` inherits from `MenuNode`, and adds abstract logic to create a menu in an app, from the data loaded in `MenuNode`
 
-Ideally you only overwrite these methods
+Ideally you only overwrite these methods, and don't change the setup method.
+in case of very custom stuff, you might want to edit the setup method and ignore these methods.
 ```python
 @property  
 def _default_root_parent(self):  
@@ -47,5 +45,15 @@ use lowercase name, with underscore for app module names
 in `def menu_node_class` we convert this name to CamelCase to grab the app node.
 
 every app module should have an app node, named `MenuNodeMyApp`, e.g. `MenuNodeMax`
+the easiest is to have a look at existing apps.
 
-the easiest is to have a look at e
+
+
+
+
+
+
+
+
+
+Feel free to make a PR for the wiki too. Not sure yet on the process for this, might need to setup a mirror repo.

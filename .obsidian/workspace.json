@@ -74,9 +74,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "2125aa514da7cd60",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dev-docs/Architecture.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -212,17 +224,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "a97589f5fca6d438",
+  "active": "2125aa514da7cd60",
   "lastOpenFiles": [
+    "menu-features/callback command.md",
+    "menu-features/Separator.md",
+    "Dev-docs/Architecture.md",
     "Alternatives.md",
     "Home.md",
+    "Vision.md",
     "Test.md",
-    "menu-features/Separator.md",
     "Applications/Applications.md",
-    "menu-features/callback command.md",
     "Applications/Supported-applications.md",
-    "testfolder/testnote2.md",
-    "testfolder/testnote1.md",
-    "Applications/Blender.md"
+    "testfolder/testnote2.md"
   ]
 }
