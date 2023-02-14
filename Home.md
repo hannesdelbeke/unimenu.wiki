@@ -4,9 +4,9 @@ UniMenu is a pure python module to add python commands to the menu.
 Great for creating menu configs that are shared between applications. E.g. in a VFX or game studio pipeline.
 
 ## Feature overview
-❌ Not easily supported ( with current unimenu implementation )
-✅ Implemented
-🛠️ To implement
+- ❌ Not easily supported ( with current unimenu implementation )
+- ✅ Implemented
+- 🛠️ To implement
 - [ ] Not investigated yet
 
 | App               | Icon | Separator | Labeled separator    | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
