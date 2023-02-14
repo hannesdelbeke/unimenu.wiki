@@ -9,7 +9,7 @@
 	- [[Substance Painter]]
 - Dev Docs
 	- [[Architecture]]
-- Features
+- [[features overview]]
 	- [[callback command]]
 	- [[Separator]]
 - [[Alternatives]]

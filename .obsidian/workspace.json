@@ -93,7 +93,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -166,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -183,7 +183,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -206,7 +206,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "menu-features/features overview.md"
+                "file": "_Sidebar.md"
               }
             }
           },
@@ -238,15 +238,15 @@
   },
   "active": "5f59ebc4e8510a03",
   "lastOpenFiles": [
-    "Dev-docs/Architecture.md",
-    "menu-features/callback command.md",
     "menu-features/features overview.md",
+    "_Sidebar.md",
+    "Applications/Substance Painter.md",
+    "menu-features/callback command.md",
+    "Dev-docs/Architecture.md",
     "menu-features/Separator.md",
     "Home.md",
-    "_Sidebar.md",
     "Alternatives.md",
     "Vision.md",
-    "Test.md",
-    "Applications/Applications.md"
+    "Test.md"
   ]
 }
