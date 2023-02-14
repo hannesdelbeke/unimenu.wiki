@@ -23,12 +23,8 @@
             "id": "1db3e196ef4a0546",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "testfolder/testnote1.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "empty",
+              "state": {}
             }
           },
           {
@@ -37,14 +33,50 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "testfolder/testnote2.md",
+                "file": "menu-features/callback command.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "608b9e0cdbf555a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "9569fad3e3ff06b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Alternatives.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "a97589f5fca6d438",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dev-docs/Architecture.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -110,7 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "testfolder/testnote2.md",
+                "file": "Dev-docs/Architecture.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "testfolder/testnote2.md",
+                "file": "Dev-docs/Architecture.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +182,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "testfolder/testnote2.md"
+                "file": "Dev-docs/Architecture.md"
               }
             }
           },
@@ -180,17 +212,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "1f6f547585040eab",
+  "active": "a97589f5fca6d438",
   "lastOpenFiles": [
-    "testfolder/testnote1.md",
+    "Alternatives.md",
     "Home.md",
-    "callback command.md",
-    "Separator.md",
-    "Blender.md",
-    "Krita.md",
-    "Substance Painter.md",
-    "Qt.md",
-    "Maya.md",
-    "Max.md"
+    "Test.md",
+    "menu-features/Separator.md",
+    "Applications/Applications.md",
+    "menu-features/callback command.md",
+    "Applications/Supported-applications.md",
+    "testfolder/testnote2.md",
+    "testfolder/testnote1.md",
+    "Applications/Blender.md"
   ]
 }
