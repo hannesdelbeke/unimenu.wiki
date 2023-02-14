@@ -1,5 +1,5 @@
 UniMenu uses string commands from a dict / config.
-But several apps also support passing callbacks directly to the menu.
+But several apps support passing callbacks directly to the menu.
 This can be usefull when dynamically creating a menu.
 
 ## Creating a menu from a string command

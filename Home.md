@@ -6,7 +6,7 @@ Great for creating menu configs that are shared between applications. E.g. in a 
 ## Feature overview
 ❌ Not easily supported ( with current unimenu implementation )
 ✅ Implemented
-🛠️ Should be possible to implement
+🛠️ To implement
 - [ ] Not investigated yet
 
 | App               | Icon | Separator | Labeled separator    | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
