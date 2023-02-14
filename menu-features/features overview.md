@@ -26,15 +26,15 @@
 
 ¹²³⁴⁵⁶⁷⁸⁹⁰
 
-### other features TODO
+### other features TODO 🛠️
 - checkbox, e.g. Krita
 - shortcuts - Krita, Blender, Unreal
 - option button, e.g. maya
 every menu item can have several attributes.
 The core attributes are **label** and **command**
 
-other apps TODO
-- see QT apps on [wikipedia](https://en.wikipedia.org/wiki/Qt_(software)#:~:text=Applications%20using%20Qt,-See%20also%3A%20Category&text=Ableton%20Live,Crimson%20Edition%20driver%20tool%20application.)
+### other apps TODO 🛠️
+- see QT apps on [Wikipedia](https://en.wikipedia.org/wiki/Qt_(software)#:~:text=Applications%20using%20Qt,-See%20also%3A%20Category&text=Ableton%20Live,Crimson%20Edition%20driver%20tool%20application.)
 	- CryEngine
 	- ROBLOX studio
 - GODOT

@@ -11,7 +11,7 @@
 	- [[Architecture]]
 - [[features overview]]
 	- [[callback command]]
-	- [[Separator]]
+	- todo - setup, teardown, ...
 - [[Alternatives]]
 - [[Vision]]
 - [[compatibility]]
