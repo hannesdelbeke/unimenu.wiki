@@ -9,11 +9,11 @@
 
 | App               | Icon | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
 | ----------------- | ---- | --------- | ----------------- | ---------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------- |
-| Qt                | ✅   | ✅        |                   | ✅                     | ✅      | ✅       | any Qt                                                                                            |
+| Qt                | ✅   | ✅        | 🛠️                | ✅                     | ✅      | ✅       | any Qt                                                                                            |
 | Maya              | 🛠️   | ✅        | 🛠️                | ✅                     | ❌      | ✅       | PySide2 & native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html)  |
 | Max ²             | 🛠️   | ✅        | ❌                | ❌                     | 🛠️      |          | PySide2 & native menu                                                                             |
 | Substance Painter |      |           |                   |                        |         |          | PySide2                                                                                           |
-| Krita             | ❌   | 🛠️        | ❌                |                        | ❌      |          | PyQt5                                                                                             |
+| Krita ³           | ❌   | 🛠️        | ❌                |                        | ❌      |          | PyQt5                                                                                             |
 | Blender           | ✅   | ✅        | ❌                | ❌                     | 🛠️      |          | GHOST [Menu Operator](https://docs.blender.org/api/current/bpy.types.Menu.html)                   |
 | Unreal            | 🛠️   | 🛠️        | 🛠️                |                        | 🛠️      |          | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
 | Marmoset          | ❌   | ❌        |                   |                        |         |          | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)                               |
@@ -21,6 +21,9 @@
 ¹ some apps only support string commands, some support passing functions & callbacks.
 
 ² ⚠️ Max maintains it's created menu on restart, inconsistent with other apps.
+
+³ Some Krita features should be doable with PyQt5 but don't work by default. They likely are disabled in the parent QT window. Not yet figured out how to enable e.g. tooltips or icons, and the default menu entries don't use them either.
+
 ¹²³⁴⁵⁶⁷⁸⁹⁰
 
 ### other features TODO
@@ -29,6 +32,14 @@
 - option button, e.g. maya
 every menu item can have several attributes.
 The core attributes are **label** and **command**
+
+other apps TODO
+- see QT apps on [wikipedia](https://en.wikipedia.org/wiki/Qt_(software)#:~:text=Applications%20using%20Qt,-See%20also%3A%20Category&text=Ableton%20Live,Crimson%20Edition%20driver%20tool%20application.)
+	- CryEngine
+	- ROBLOX studio
+- GODOT
+- Unity
+- Photoshop, after effects, illustrator, …
 
 # Attributes
 
