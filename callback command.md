@@ -4,7 +4,6 @@ This can be usefull when dynamically creating a menu.
 
 ## Creating a menu from a string command
 ```python
-import sys
 import unimenu
 
 config = {
@@ -23,5 +22,14 @@ app_menu_node = unimenu.setup(config)
 ## Create menu with callback
 
 ```python
-unimenu
+import unimenu
+
+def hello_world():
+    print("hello world")
+
+config = {}
+node = unimenu.load(config)
+node.name = 'hello_world'
+node.command = hello_world
+app_node = node.setup()
 ```

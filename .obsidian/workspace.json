@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "callback command.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "callback command.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "callback command.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "callback command.md"
+                "file": "Home.md"
               }
             }
           },
@@ -157,6 +157,7 @@
   },
   "active": "00f9402968b67e51",
   "lastOpenFiles": [
+    "callback command.md",
     "Home.md",
     "Substance Painter.md",
     "Qt.md",
@@ -165,7 +166,6 @@
     "Marmoset.md",
     "Krita.md",
     "Blender.md",
-    "Test.md",
-    "Supported-applications.md"
+    "Test.md"
   ]
 }

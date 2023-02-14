@@ -15,6 +15,7 @@ Great for creating menu configs that are shared between applications. E.g. in a 
 | Marmoset          | ❌    | ❌         | ?              |  ?       | ?        | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)    |
 | Blender           | ✅   | ✅        | ?             |         | ?        | GHOST [Menu Operator](https://docs.blender.org/api/current/bpy.types.Menu.html)   |
 | Unreal            | ?    | ?         | ?              |         | ?        | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
+
 ¹ some apps only support string commands, some support passing functions & callbacks.
 ² ⚠️ Max maintains it's created menu on restart, inconsistent with other apps.
 ¹²³⁴⁵⁶⁷⁸⁹⁰
