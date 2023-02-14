@@ -15,3 +15,5 @@ while it.hasNext():
 ```
 
 **TODO** figure out and add instructions how to add custom icons
+
+note: print doesn't print to the console. This can confuse users when testing unimenu.

@@ -1,0 +1,2 @@
+-   load on startup with a script in the [startup folder](https://docs.blender.org/manual/en/dev/advanced/blender_directory_layout.html#path-layout)
+-   support blender icons in menu (see [sample yaml](https://github.com/hannesdelbeke/unimenu/blob/main/samples/menu_config_blender.yaml))
