@@ -9,9 +9,3 @@ The modularity of UniMenu let's you load different menus for teams & projects.
 
 To learn more about implementing, checkout the [[features overview]]
 
-
-
-
-> [!NOTE]
-> - This wiki is compatible with [Obsidian](https://obsidian.md/)
-> - https://github.com/hannesdelbeke/unimenu.wiki.git
