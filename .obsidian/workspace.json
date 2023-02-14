@@ -81,7 +81,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dev-docs/Architecture.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -154,7 +154,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Dev-docs/Architecture.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,7 +171,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Dev-docs/Architecture.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -194,7 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Dev-docs/Architecture.md"
+                "file": "_Sidebar.md"
               }
             }
           },
@@ -226,9 +226,9 @@
   },
   "active": "2125aa514da7cd60",
   "lastOpenFiles": [
+    "Dev-docs/Architecture.md",
     "menu-features/callback command.md",
     "menu-features/Separator.md",
-    "Dev-docs/Architecture.md",
     "Alternatives.md",
     "Home.md",
     "Vision.md",
