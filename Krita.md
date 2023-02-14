@@ -1,4 +1,6 @@
-Tools/Scripts/S
+- You can run Python from `Tools/Scripts/Scripter`
+- To make a Python plugin, see the [Krita docs](https://docs.krita.org/en/user_manual/python_scripting/krita_python_plugin_howto.html)
+
 ## Icons
   
 list all icons in Krita
