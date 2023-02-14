@@ -26,10 +26,9 @@ import unimenu
 def hello_world():
     print("hello world")
 
-config = {}
-node = unimenu.load(config)
-node.name = 'hello_world'
-node.command = hello_world
-app_node = node.setup()
+action_node = unimenu.Node(label="hello_world", command=hello_world)
+menu_node = unimenu.Node(label="my menu")
+menu_node.children = [action_node]
+node = menu_node.setup()
 ```
 
