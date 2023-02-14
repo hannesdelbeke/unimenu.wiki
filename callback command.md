@@ -20,7 +20,6 @@ app_menu_node = unimenu.setup(config)
 ```
 
 ## Create menu with callback
-
 ```python
 import unimenu
 
@@ -33,3 +32,4 @@ node.name = 'hello_world'
 node.command = hello_world
 app_node = node.setup()
 ```
+
