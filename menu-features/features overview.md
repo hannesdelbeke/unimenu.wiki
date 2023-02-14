@@ -20,7 +20,7 @@ The core attributes are **label** and **command**
 - 🛠️ To implement
 - [ ] Not investigated yet
 
-| App               | Icon | [[Separator]] | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
+| App               | Icon | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
 | ----------------- | ---- | ------------- | ----------------- | ---------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------- |
 | Maya              | 🛠️   | ✅            | 🛠️                | ✅                     | ❌      | ✅       | PySide2 & native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html)  |
 | Max ²             | 🛠️   | ✅            | ❌                | ❌                     | 🛠️      |          | PySide2 & native menu                                                                             |
@@ -80,8 +80,8 @@ node2.label      # "labeled separator"
 node1.run()
 # find out if a node is a separator
 node2.is_separator()
-# get a node's parent
+# get a node's parent. When you ask the parent of a non-root-menuNode, 
+# it'll return the parent MenuNode. 
+# This attribute isn't explicitly saved back to the config.
 node2.parent
-
-
 ```

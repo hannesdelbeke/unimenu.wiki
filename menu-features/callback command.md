@@ -1,9 +1,9 @@
-UniMenu uses string commands from a dict / config.
+UniMenu uses string commands from a dictionary or config.
 But several apps support passing callbacks directly to the menu.
-This can be usefull when dynamically creating a menu.
+This can be useful when dynamically creating a menu.
 
 ## Setup env
-convenience code: if you don't have unimenu setup in your environment, you can append your unimenu repo path to the system Path, before running below sample code
+convenience code: if you don't have UniMenu setup in your environment, you can append your UniMenu repo path to the system Path, before running below sample code
 ```python
 import sys
 sys.path.append(r"C:\Users\hanne\OneDrive\Documents\repos\openmenu")

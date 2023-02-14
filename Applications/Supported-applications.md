@@ -1,8 +1,0 @@
-- Maya
-- Max
-- Blender
-- Krita
-- Marmoset
-- Qt (PySide PyQt)
-- Substance Painter
-- Marmoset
