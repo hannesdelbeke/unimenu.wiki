@@ -86,9 +86,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "5f59ebc4e8510a03",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "menu-features/features overview.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -154,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "menu-features/features overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,7 +183,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "menu-features/features overview.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -194,7 +206,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "menu-features/features overview.md"
               }
             }
           },
@@ -224,17 +236,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "2125aa514da7cd60",
+  "active": "5f59ebc4e8510a03",
   "lastOpenFiles": [
     "Dev-docs/Architecture.md",
     "menu-features/callback command.md",
+    "menu-features/features overview.md",
     "menu-features/Separator.md",
-    "Alternatives.md",
     "Home.md",
+    "_Sidebar.md",
+    "Alternatives.md",
     "Vision.md",
     "Test.md",
-    "Applications/Applications.md",
-    "Applications/Supported-applications.md",
-    "testfolder/testnote2.md"
+    "Applications/Applications.md"
   ]
 }
