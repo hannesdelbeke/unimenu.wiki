@@ -1,0 +1,4 @@
+maya supports 
+
+- icon
+- submenu
