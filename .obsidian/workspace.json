@@ -81,7 +81,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "github-wiki/_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -168,15 +168,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
-                "mode": "preview",
+                "file": "github-wiki/_Sidebar.md",
+                "mode": "source",
                 "backlinks": true,
                 "source": true
               }
             }
+          },
+          {
+            "id": "1a00f0f9e6ca4e60",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "github-wiki/_Sidebar-test.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 13
+        "currentTab": 14
       }
     ],
     "direction": "vertical"
@@ -242,7 +255,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "github-wiki/_Sidebar-test.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -259,7 +272,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "github-wiki/_Sidebar-test.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -282,7 +295,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "github-wiki/_Sidebar-test.md"
               }
             }
           },
@@ -312,11 +325,11 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "9fefa9d76d536a5f",
+  "active": "83055766a1de11b3",
   "lastOpenFiles": [
+    "github-wiki/_Sidebar.md",
     "Wiki contribute guide.md",
-    "_Sidebar.md",
-    "_Footer.md",
+    "github-wiki/_Footer.md",
     "icons/ICON-Unreal.svg",
     "icons/ICON-Autodesk-3ds-Max.svg",
     "Home.md",
