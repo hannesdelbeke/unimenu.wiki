@@ -51,3 +51,6 @@ TODO provide example
 1. add icon to `Qresources`
 2. use the path-string in the icon attribute
 see https://www.pythonguis.com/tutorials/qresource-system/
+
+## separator
+How a separator is represented depends on the widget it is inserted into. Under most circumstances the text, submenu, and icon will be ignored for separator actions. [source](https://doc.qt.io/qtforpython-5/PySide2/QtWidgets/QAction.html#PySide2.QtWidgets.PySide2.QtWidgets.QAction.setSeparator)

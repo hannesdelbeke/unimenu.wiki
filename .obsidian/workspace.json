@@ -130,7 +130,7 @@
               "type": "markdown",
               "state": {
                 "file": "menu-features/features overview.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               }
             }
@@ -275,14 +275,14 @@
   "active": "e4fbf73482d4d465",
   "lastOpenFiles": [
     "Applications/Qt.md",
-    "image/print all qt resources-1676464679534.jpeg",
-    "menu-features/features overview.md",
     "Applications/Blender.md",
+    "Applications/Krita.md",
+    "Applications/Maya.md",
+    "menu-features/features overview.md",
+    "Applications/Substance Painter.md",
+    "image/print all qt resources-1676464679534.jpeg",
     "_Sidebar.md",
     "menu-features/callback command.md",
-    "icons/ICON-Autodesk-3ds-Max.svg",
-    "icons/ICON-Blender.svg",
-    "icons/ICON-Autodesk-Maya.svg",
-    "_Footer.md"
+    "icons/ICON-Autodesk-3ds-Max.svg"
   ]
 }
