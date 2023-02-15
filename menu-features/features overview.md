@@ -9,13 +9,13 @@
 | App                   | native icons | custom icons | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
 | --------------------- | ------------ | ------------ | --------- | ----------------- | ---------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------- |
 | [[Qt]]                | ✅           | ✅           | ✅        | ⚠️⁴               | ✅                     | ✅      | 🛠️       | any Qt                                                                                            |
-| [[Maya]]              | 🛠️           |              | ✅        | 🛠️                | ✅                     | ❌      | ✅       | PySide2 & native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html)  |
-| [[Max]] ²             | 🛠️           |              | ✅        | ❌                | ❌                     | 🛠️      | 🛠️       | PySide2 & native menu                                                                             |
-| [[Substance Painter]] |              |              |           |                   | ✅                     |         | 🛠️       | PySide2                                                                                           |
+| [[Maya]]              | 🛠️           | ❔           | ✅        | 🛠️                | ✅                     | ❌      | ✅       | PySide2 & native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html)  |
+| [[Max]] ²             | 🛠️           | ❔           | ✅        | ❌                | ❌                     | 🛠️      | 🛠️       | PySide2 & native menu                                                                             |
+| [[Substance Painter]] | ❔           | ❔           | ❔        | ❔                | ✅                     | ❔      | 🛠️       | PySide2                                                                                           |
 | [[Krita]] ³           | ✅           | ❌           | ✅        | ✅                | ✅                     | ✅      | 🛠️       | PyQt5                                                                                             |
 | [[Blender]]           | ✅           | 🛠️           | ✅        | ❌                | ✅                     | ✅      | 🛠️       | GHOST [Menu Operator](https://docs.blender.org/api/current/bpy.types.Menu.html)                   |
-| [[Unreal]]            | ✅           | 🛠️           | 🛠️        | 🛠️                |                        | 🛠️      | 🛠️       | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
-| [[Marmoset]]          | ❌           | ❌           | ❌        | ❌                |                        |         | 🛠️       | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)                               |
+| [[Unreal]]            | ✅           | 🛠️           | 🛠️        | 🛠️                | ❌                     | 🛠️      | 🛠️       | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
+| [[Marmoset]]          | ❌           | ❌           | ❌        | ❌                | ❔                     | ❔      | 🛠️       | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)                               |
 
 <details>
 <summary>Additional info ¹²³⁴⁵⁶⁷⁸⁹⁰</summary>
@@ -45,7 +45,7 @@ The core attributes are **label** and **command**
 - GODOT
 - Unity
 - Photoshop, after effects, illustrator, …
-- houdini
+- Houdini
 - substance designer
 
 # Attributes
