@@ -182,14 +182,27 @@
               "type": "markdown",
               "state": {
                 "file": "Home.md",
-                "mode": "source",
+                "mode": "preview",
                 "backlinks": true,
                 "source": true
               }
             }
+          },
+          {
+            "id": "a40fde8f2157228a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Applications/Maya.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 14
+        "currentTab": 15
       }
     ],
     "direction": "vertical"
@@ -255,7 +268,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Applications/Maya.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -272,7 +285,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Applications/Maya.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -295,7 +308,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Applications/Maya.md"
               }
             }
           },
@@ -325,17 +338,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "1a00f0f9e6ca4e60",
+  "active": "a40fde8f2157228a",
   "lastOpenFiles": [
-    "_Sidebar-test.md",
-    "_Sidebar.md",
-    "Wiki contribute guide.md",
-    "_Footer.md",
-    "icons/ICON-Unreal.svg",
-    "icons/ICON-Autodesk-3ds-Max.svg",
-    "Home.md",
-    "icons/ICON-Blender.svg",
-    "icons/ICON-Autodesk-Maya.svg",
-    "menu-features/features overview.md"
+    "Applications/_template.md",
+    "Applications/Maya.md",
+    "Applications/Max.md",
+    "Applications/Marmoset.md",
+    "Applications/Krita.md",
+    "Applications/Qt.md",
+    "Applications/Substance Painter.md",
+    "Applications/Unreal.md",
+    "Applications/Blender.md",
+    "Home.md"
   ]
 }

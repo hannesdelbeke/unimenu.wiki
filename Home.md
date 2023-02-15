@@ -18,7 +18,7 @@ Great for a VFX or game pipeline.
 ```
 
 ## 🧩Modular 
-The modularity of UniMenu allows you to adapt your menus based on context. E.g. different menu-configs for teams & projects. Configs can be loaded additively.
+The modularity of UniMenu allows you to adapt your menus based on context. E.g. different menu-configs for user-roles, teams & projects. Configs can be loaded additively.
 ```mermaid
   graph TD;
       Studio-Config-->App-Menu;
@@ -28,6 +28,5 @@ The modularity of UniMenu allows you to adapt your menus based on context. E.g. 
 
 Developed as a pure Python module to avoid any compiling, and just plug & play!
 
-## 💪Get started! 
+## 🚀Get started! 
 To learn more about implementing, checkout the [[features overview]]
-
