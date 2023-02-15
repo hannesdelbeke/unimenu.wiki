@@ -40,6 +40,8 @@ The core attributes are **label** and **command**
 - GODOT
 - Unity
 - Photoshop, after effects, illustrator, …
+- houdini
+- substance designer
 
 # Attributes
 

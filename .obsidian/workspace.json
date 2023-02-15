@@ -129,7 +129,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "menu-features/features overview.md",
                 "mode": "source",
                 "source": false
               }
@@ -202,7 +202,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "menu-features/features overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -219,7 +219,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "menu-features/features overview.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -242,7 +242,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "menu-features/features overview.md"
               }
             }
           },
@@ -274,13 +274,13 @@
   },
   "active": "e4fbf73482d4d465",
   "lastOpenFiles": [
+    "_Sidebar.md",
     "_Footer.md",
     "menu-features/features overview.md",
     "Home.md",
     "menu-features/callback command.md",
     "menu-features/Separator.md",
     "Applications/Supported-applications.md",
-    "_Sidebar.md",
     "other/compatibility.md",
     "Applications/Blender.md",
     "other/Vision.md"
