@@ -1,9 +1,12 @@
 [[Home]]
 - Applications
-|     |     |
-| --- | --- |
-|   [[Blender]]   |   ![ICON-Blender.svg](icons/ICON-Blender.svg)  |
-	
+
+| test        | test                                        |
+| ----------- | ------------------------------------------- |
+| [[Blender]] | ![ICON-Blender.svg](icons/ICON-Blender.svg) |
+|             |                                             |
+
+
 - [[Krita]]
 - [[Marmoset]]
 - [[Max]]
