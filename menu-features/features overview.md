@@ -5,7 +5,6 @@
 - ❌ Not easily supported ( with current UniMenu implementation )
 - ✅ Implemented
 - 🛠️ To implement
-- [ ] Not investigated yet
 
 | App                   | native icons | custom icons | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
 | --------------------- | ------------ | ------------ | --------- | ----------------- | ---------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------- |
@@ -35,6 +34,7 @@
 - checkbox, e.g. Krita
 - shortcuts - Krita, Blender, Unreal
 - option button, e.g. maya
+- disabled hints, e.g. Blender [disabled hints](https://wiki.blender.org/wiki/Source/Interface/Operators)
 every menu item can have several attributes.
 The core attributes are **label** and **command**
 
