@@ -3,6 +3,8 @@
 ### Default icons
 All default Qt resources can be seen with this code. Note default resources can vary between apps.
 example path: `:/qt-project.org/styles/commonstyle/images/up-32.png`
+you can use this string in the config
+
 ![[print all qt resources-1676464679534.jpeg]]
 
 ```python
@@ -45,4 +47,7 @@ w.show()
 ```
 
 ### Custom icons
-TODO
+TODO provide example
+1. add icon to `Qresources`
+2. use the path-string in the icon attribute
+see https://www.pythonguis.com/tutorials/qresource-system/
