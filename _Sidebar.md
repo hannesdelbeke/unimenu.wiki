@@ -1,6 +1,6 @@
 [[Home]]
 - Applications
-	- [[Blender]] ![ICON-Blender.svg](icons/ICON-Blender.svg | width=100px)
+	- [[Blender]] ![ICON-Blender.svg](icons/ICON-Blender.svg)
 	- [[Krita]]
 	- [[Marmoset]]
 	- [[Max]]
