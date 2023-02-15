@@ -19,16 +19,16 @@
 | [[Marmoset]]          | ❌           | ❌           | ❌        | ❌                |                        |         |          | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)                               |
 
 <details>
-<summary>Additional info</summary>
-¹ some apps only support string commands, some support passing functions & callbacks.
+<summary>Additional info ¹²³⁴⁵⁶⁷⁸⁹⁰</summary>
 
-² ⚠️ Max maintains it's created menu on restart, inconsistent with other apps.
+> ¹ some apps only support string commands, some support passing functions & callbacks.
+> 
+> ² ⚠️ Max maintains it's created menu on restart, inconsistent with other apps.
+> 
+> ³ Some Krita features should be doable with PyQt5 but don't work by default. They likely are disabled in the parent QT window. Not yet figured out how to enable e.g. tooltips or icons, and the default menu entries don't use them either.
+> 
+> ⁴ Support for labeled separators, depends on the stylesheet used. The default Qt one wont show this. But without any additional code, this works in e.g. Krita.
 
-³ Some Krita features should be doable with PyQt5 but don't work by default. They likely are disabled in the parent QT window. Not yet figured out how to enable e.g. tooltips or icons, and the default menu entries don't use them either.
-
-⁴ Support for labeled separators, depends on the stylesheet used. The default Qt one wont show this. But without any additional code, this works in e.g. Krita.
-
-¹²³⁴⁵⁶⁷⁸⁹⁰
 </details>
 
 ### other features TODO 🛠️
