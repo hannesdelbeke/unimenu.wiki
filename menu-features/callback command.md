@@ -2,9 +2,6 @@ UniMenu uses string commands from a dictionary or config.
 But several apps support passing callbacks directly to the menu.
 This can be useful when dynamically creating a menu.
 
-|  String command   | Callback    |
-| --- | --- |
-|  `command = "print('Item 1')"`   |     |
 String command:
 ```python
 command = "print('Item 1')"
