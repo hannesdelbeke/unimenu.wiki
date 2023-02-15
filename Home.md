@@ -8,8 +8,8 @@ Your studio has several teams, several projects, several applications to support
 
 ## ⚙️UniMenu 
 Imagine a consistent workflow across your whole pipeline, controlled from a single file.
-[UniMenu](https://github.com/hannesdelbeke/unimenu) let's you create menus for all your apps from the same config. 
-Great for creating menu configs that are shared between applications. e.g. a VFX or game pipeline.
+[UniMenu](https://github.com/hannesdelbeke/unimenu) let's you create menus for all your applications from the same config. 
+Great for a VFX or game pipeline.
 ```mermaid
   graph TD;
       UniMenu-Config-->App1;
@@ -18,7 +18,7 @@ Great for creating menu configs that are shared between applications. e.g. a VFX
 ```
 
 ## 🧩Modular 
-The modularity of UniMenu let's you load different menus for teams & projects. Configs can be loaded additively.
+The modularity of UniMenu allows you to adapt your menus based on context. E.g. different menu-configs for teams & projects. Configs can be loaded additively.
 ```mermaid
   graph TD;
       Studio-Config-->App-Menu;
