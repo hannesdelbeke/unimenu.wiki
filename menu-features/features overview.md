@@ -9,7 +9,7 @@
 
 | App                   | native icons | custom icons | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
 | --------------------- | ------------ | ------------ | --------- | ----------------- | ---------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------- |
-| [[Qt]]                | ✅           | ✅           | ✅        | ❌                | ✅                     | ✅      | 🛠️       | any Qt                                                                                            |
+| [[Qt]]                | ✅           | ✅           | ✅        | ⚠️⁴                | ✅                     | ✅      | 🛠️       | any Qt                                                                                            |
 | [[Maya]]              | 🛠️           |              | ✅        | 🛠️                | ✅                     | ❌      | ✅       | PySide2 & native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html)  |
 | [[Max]] ²             | 🛠️           |              | ✅        | ❌                | ❌                     | 🛠️      |          | PySide2 & native menu                                                                             |
 | [[Substance Painter]] |              |              |           |                   |                        |         |          | PySide2                                                                                           |
@@ -18,11 +18,14 @@
 | [[Unreal]]            | 🛠️           |              | 🛠️        | 🛠️                |                        | 🛠️      |          | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
 | [[Marmoset]]          | ❌           | ❌           | ❌        | ❌                |                        |         |          | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)                               |
 
+
 ¹ some apps only support string commands, some support passing functions & callbacks.
 
 ² ⚠️ Max maintains it's created menu on restart, inconsistent with other apps.
 
 ³ Some Krita features should be doable with PyQt5 but don't work by default. They likely are disabled in the parent QT window. Not yet figured out how to enable e.g. tooltips or icons, and the default menu entries don't use them either.
+
+⁴ Support for labeled separators, depends on the stylesheet used. The default Qt one wont show this. But without any additional code, this works in e.g. Krita.
 
 ¹²³⁴⁵⁶⁷⁸⁹⁰
 

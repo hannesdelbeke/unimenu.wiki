@@ -131,6 +131,7 @@
               "state": {
                 "file": "menu-features/features overview.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": false
               }
             }
@@ -274,11 +275,11 @@
   },
   "active": "e4fbf73482d4d465",
   "lastOpenFiles": [
+    "Applications/Krita.md",
+    "menu-features/features overview.md",
     "Applications/Qt.md",
     "Applications/Blender.md",
-    "Applications/Krita.md",
     "Applications/Maya.md",
-    "menu-features/features overview.md",
     "Applications/Substance Painter.md",
     "image/print all qt resources-1676464679534.jpeg",
     "_Sidebar.md",

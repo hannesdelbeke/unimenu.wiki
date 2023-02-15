@@ -14,6 +14,8 @@ while it.hasNext():
         print(name)
 ```
 
+default qt icons are also available, see [[Qt]]
 **TODO** figure out and add instructions how to add custom icons
 
-note: print doesn't print to the console. This can confuse users when testing unimenu.
+## other
+labeled separator & tooltip & icon are not in any of the default Krita menus, but they can be achieved with UniMenu in Krita.
