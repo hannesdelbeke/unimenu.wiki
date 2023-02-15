@@ -192,9 +192,12 @@
             "id": "a40fde8f2157228a",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg"
+                "file": "Applications/Maya.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
               }
             }
           }
@@ -265,7 +268,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg",
+                "file": "Applications/Maya.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -282,7 +285,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg",
+                "file": "Applications/Maya.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -305,7 +308,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg"
+                "file": "Applications/Maya.md"
               }
             }
           },
@@ -337,6 +340,8 @@
   },
   "active": "83055766a1de11b3",
   "lastOpenFiles": [
+    "menu-features/features overview.md",
+    "icons/ICON-Autodesk-3ds-Max.svg",
     "_Sidebar.md",
     "other/Alternatives.md",
     "Applications/Maya.md",
@@ -344,8 +349,6 @@
     "Applications/_template.md",
     "Applications/Marmoset.md",
     "Applications/Krita.md",
-    "Applications/Qt.md",
-    "Applications/Substance Painter.md",
-    "Applications/Unreal.md"
+    "Applications/Qt.md"
   ]
 }
