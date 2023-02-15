@@ -7,16 +7,16 @@
 - 🛠️ To implement
 - [ ] Not investigated yet
 
-| App               | Icon | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
-| ----------------- | ---- | --------- | ----------------- | ---------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------- |
-| Qt                | ✅   | ✅        | 🛠️                | ✅                     | ✅      | ✅       | any Qt                                                                                            |
-| Maya              | 🛠️   | ✅        | 🛠️                | ✅                     | ❌      | ✅       | PySide2 & native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html)  |
-| Max ²             | 🛠️   | ✅        | ❌                | ❌                     | 🛠️      |          | PySide2 & native menu                                                                             |
-| Substance Painter |      |           |                   |                        |         |          | PySide2                                                                                           |
-| Krita ³           | ❌   | 🛠️        | ❌                |                        | ❌      |          | PyQt5                                                                                             |
-| Blender           | ✅   | ✅        | ❌                | ❌                     | 🛠️      |          | GHOST [Menu Operator](https://docs.blender.org/api/current/bpy.types.Menu.html)                   |
-| Unreal            | 🛠️   | 🛠️        | 🛠️                |                        | 🛠️      |          | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
-| Marmoset          | ❌   | ❌        |                   |                        |         |          | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)                               |
+| App               | native icons | custom icons | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
+| ----------------- | ------------ | ------------ | --------- | ----------------- | ---------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------- |
+| [[Qt]]                |              |              | ✅        | 🛠️                | ✅                     | ✅      | ✅       | any Qt                                                                                            |
+| [[Maya]]              | 🛠️           |              | ✅        | 🛠️                | ✅                     | ❌      | ✅       | PySide2 & native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html)  |
+| [[Max]] ²             | 🛠️           |              | ✅        | ❌                | ❌                     | 🛠️      |          | PySide2 & native menu                                                                             |
+| [[Substance Painter]] |              |              |           |                   |                        |         |          | PySide2                                                                                           |
+| [[Krita]] ³           | ❌           | ❌           | 🛠️        | ❌                |                        | ❌      |          | PyQt5                                                                                             |
+| [[Blender]]           | ✅           | 🛠️           | ✅        | ❌                | ❌                     | 🛠️      |          | GHOST [Menu Operator](https://docs.blender.org/api/current/bpy.types.Menu.html)                   |
+| [[Unreal]]            | 🛠️           |              | 🛠️        | 🛠️                |                        | 🛠️      |          | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
+| [[Marmoset]]          | ❌           | ❌           | ❌        |                   |                        |         |          | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)                               |
 
 ¹ some apps only support string commands, some support passing functions & callbacks.
 

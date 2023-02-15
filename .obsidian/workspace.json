@@ -129,9 +129,9 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
-                "mode": "source",
-                "source": true
+                "file": "menu-features/features overview.md",
+                "mode": "preview",
+                "source": false
               }
             }
           }
@@ -202,7 +202,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "menu-features/features overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -219,7 +219,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "menu-features/features overview.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -242,7 +242,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "menu-features/features overview.md"
               }
             }
           },
@@ -275,13 +275,13 @@
   "active": "e4fbf73482d4d465",
   "lastOpenFiles": [
     "Applications/Blender.md",
+    "menu-features/features overview.md",
     "_Sidebar.md",
     "menu-features/callback command.md",
     "icons/ICON-Autodesk-3ds-Max.svg",
     "icons/ICON-Blender.svg",
     "icons/ICON-Autodesk-Maya.svg",
     "_Footer.md",
-    "menu-features/features overview.md",
     "Home.md",
     "menu-features/Separator.md"
   ]
