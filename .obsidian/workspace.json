@@ -131,7 +131,7 @@
               "state": {
                 "file": "_Sidebar.md",
                 "mode": "source",
-                "source": false
+                "source": true
               }
             }
           }
