@@ -155,15 +155,25 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Home.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
               }
             }
+          },
+          {
+            "id": "9fefa9d76d536a5f",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "icons/ICON-Autodesk-3ds-Max.svg"
+              }
+            }
           }
         ],
-        "currentTab": 12
+        "currentTab": 13
       }
     ],
     "direction": "vertical"
@@ -229,7 +239,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "icons/ICON-Autodesk-3ds-Max.svg",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -246,7 +256,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "icons/ICON-Autodesk-3ds-Max.svg",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -269,7 +279,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "menu-features/features overview.md"
+                "file": "icons/ICON-Autodesk-3ds-Max.svg"
               }
             }
           },
@@ -299,17 +309,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "253ea03cc9e5998d",
+  "active": "9fefa9d76d536a5f",
   "lastOpenFiles": [
-    "Applications/Blender.md",
+    "icons/ICON-Unreal.svg",
+    "Wiki contribute guide.md",
+    "Home.md",
+    "_Sidebar.md",
+    "icons/ICON-Blender.svg",
+    "icons/ICON-Autodesk-Maya.svg",
+    "icons/ICON-Autodesk-3ds-Max.svg",
     "menu-features/features overview.md",
-    "Applications/Krita.md",
-    "Applications/Maya.md",
-    "menu-features/callback command.md",
-    "image/print all qt resources-1676464679534.jpeg",
-    "Applications/Max.md",
-    "Applications/Marmoset.md",
-    "Applications/Unreal.md",
-    "Dev-docs/Architecture.md"
+    "Applications/Blender.md",
+    "Applications/Krita.md"
   ]
 }
