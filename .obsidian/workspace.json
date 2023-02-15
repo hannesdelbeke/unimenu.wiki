@@ -166,9 +166,12 @@
             "id": "9fefa9d76d536a5f",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg"
+                "file": "_Sidebar.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
               }
             }
           }
@@ -239,7 +242,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -256,7 +259,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -279,7 +282,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg"
+                "file": "_Sidebar.md"
               }
             }
           },
@@ -311,15 +314,15 @@
   },
   "active": "9fefa9d76d536a5f",
   "lastOpenFiles": [
-    "icons/ICON-Unreal.svg",
+    "_Footer.md",
     "Wiki contribute guide.md",
+    "icons/ICON-Unreal.svg",
+    "icons/ICON-Autodesk-3ds-Max.svg",
     "Home.md",
     "_Sidebar.md",
     "icons/ICON-Blender.svg",
     "icons/ICON-Autodesk-Maya.svg",
-    "icons/ICON-Autodesk-3ds-Max.svg",
     "menu-features/features overview.md",
-    "Applications/Blender.md",
-    "Applications/Krita.md"
+    "Applications/Blender.md"
   ]
 }
