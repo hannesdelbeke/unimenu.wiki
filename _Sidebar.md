@@ -1,13 +1,16 @@
 [[Home]]
 - Applications
-	- [[Blender]] ![ICON-Blender.svg](icons/ICON-Blender.svg)
-	- [[Krita]]
-	- [[Marmoset]]
-	- [[Max]]
-	- [[Maya]]
-	- [[Qt]]
-	- [[Substance Painter]]
-	- [[Unreal]]
+|     |     |
+| --- | --- |
+|   [[Blender]]   |   ![ICON-Blender.svg](icons/ICON-Blender.svg)  |
+	
+- [[Krita]]
+- [[Marmoset]]
+- [[Max]]
+- [[Maya]]
+- [[Qt]]
+- [[Substance Painter]]
+- [[Unreal]]
 - Dev Docs
 	- [[Architecture]]
 - [[features overview]]
