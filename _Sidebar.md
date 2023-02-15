@@ -1,7 +1,7 @@
 [[Home]]
 - Applications
 
-|                       |                                                               |
+|  App                     |  .                                                             |
 | --------------------- | ----------- |
 | [[Blender]]           | ![ICON-Blender.svg](icons/ICON-Blender.svg)                   |
 | [[Krita]]             |                                                               |
