@@ -155,7 +155,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Applications/Maya.md",
+                "file": "menu-features/features overview.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
@@ -229,7 +229,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Applications/Maya.md",
+                "file": "menu-features/features overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -246,7 +246,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Applications/Maya.md",
+                "file": "menu-features/features overview.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -269,7 +269,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Applications/Maya.md"
+                "file": "menu-features/features overview.md"
               }
             }
           },
@@ -301,15 +301,15 @@
   },
   "active": "253ea03cc9e5998d",
   "lastOpenFiles": [
-    "menu-features/features overview.md",
     "Applications/Blender.md",
+    "menu-features/features overview.md",
+    "Applications/Krita.md",
+    "Applications/Maya.md",
     "menu-features/callback command.md",
     "image/print all qt resources-1676464679534.jpeg",
-    "Applications/Maya.md",
     "Applications/Max.md",
     "Applications/Marmoset.md",
     "Applications/Unreal.md",
-    "Dev-docs/Architecture.md",
-    "Dev-docs/DEV-Blender.md"
+    "Dev-docs/Architecture.md"
   ]
 }
