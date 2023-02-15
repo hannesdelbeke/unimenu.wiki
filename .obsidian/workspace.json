@@ -130,7 +130,7 @@
               "type": "markdown",
               "state": {
                 "file": "Applications/Qt.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               }
             }
@@ -274,6 +274,8 @@
   },
   "active": "e4fbf73482d4d465",
   "lastOpenFiles": [
+    "image/print all qt resources-1676464679534.jpeg",
+    "Applications/Qt.md",
     "menu-features/features overview.md",
     "Applications/Blender.md",
     "_Sidebar.md",
@@ -281,8 +283,6 @@
     "icons/ICON-Autodesk-3ds-Max.svg",
     "icons/ICON-Blender.svg",
     "icons/ICON-Autodesk-Maya.svg",
-    "_Footer.md",
-    "Home.md",
-    "menu-features/Separator.md"
+    "_Footer.md"
   ]
 }
