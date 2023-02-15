@@ -11,3 +11,6 @@ load on startup with a script in the [startup folder](https://docs.blender.org/
 
 ## tooltip
 - Blender [guidelines](https://wiki.blender.org/wiki/Human_Interface_Guidelines/Tooltips) on writing a good tooltip
+
+---
+for developers, see [[DEV-Blender]]
