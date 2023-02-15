@@ -14,7 +14,7 @@
 | [[Substance Painter]] |              |              |           |                   | ✅                     |         | 🛠️       | PySide2                                                                                           |
 | [[Krita]] ³           | ✅           | ❌           | ✅        | ✅                | ✅                     | ✅      | 🛠️       | PyQt5                                                                                             |
 | [[Blender]]           | ✅           | 🛠️           | ✅        | ❌                | ✅                     | ✅      | 🛠️       | GHOST [Menu Operator](https://docs.blender.org/api/current/bpy.types.Menu.html)                   |
-| [[Unreal]]            | 🛠️           |              | 🛠️        | 🛠️                |                        | 🛠️      | 🛠️       | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
+| [[Unreal]]            | ✅           | 🛠️           | 🛠️        | 🛠️                |                        | 🛠️      | 🛠️       | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
 | [[Marmoset]]          | ❌           | ❌           | ❌        | ❌                |                        |         | 🛠️       | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)                               |
 
 <details>
