@@ -8,3 +8,6 @@ load on startup with a script in the [startup folder](https://docs.blender.org/
 
 #### custom icons
 **untested** [info](https://blender.stackexchange.com/questions/32335/how-to-implement-custom-icons-for-my-script-addon) on custom icons
+
+## tooltip
+- Blender [guidelines](https://wiki.blender.org/wiki/Human_Interface_Guidelines/Tooltips) on writing a good tooltip

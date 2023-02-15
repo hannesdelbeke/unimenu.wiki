@@ -129,7 +129,33 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Dev-docs/Architecture.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "549add1af722dffb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dev-docs/DEV-Blender.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "253ea03cc9e5998d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dev-docs/DEV-Maya.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
@@ -137,7 +163,7 @@
             }
           }
         ],
-        "currentTab": 10
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -203,7 +229,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Dev-docs/DEV-Maya.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -220,7 +246,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Dev-docs/DEV-Maya.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -243,7 +269,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "menu-features/features overview.md"
+                "file": "Dev-docs/DEV-Maya.md"
               }
             }
           },
@@ -273,17 +299,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "e4fbf73482d4d465",
+  "active": "253ea03cc9e5998d",
   "lastOpenFiles": [
+    "Dev-docs/DEV-Blender.md",
     "Applications/Blender.md",
+    "Dev-docs/Architecture.md",
+    "menu-features/features overview.md",
     "Applications/Unreal.md",
     "Applications/Substance Painter.md",
     "Applications/Qt.md",
     "Applications/Max.md",
     "Applications/Maya.md",
-    "Applications/Krita.md",
-    "Applications/Marmoset.md",
-    "menu-features/features overview.md",
-    "menu-features/callback command.md"
+    "Applications/Krita.md"
   ]
 }
