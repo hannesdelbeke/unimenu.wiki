@@ -340,9 +340,9 @@
   },
   "active": "a40fde8f2157228a",
   "lastOpenFiles": [
-    "Applications/_template.md",
-    "Applications/Maya.md",
     "Applications/Max.md",
+    "Applications/Maya.md",
+    "Applications/_template.md",
     "Applications/Marmoset.md",
     "Applications/Krita.md",
     "Applications/Qt.md",
