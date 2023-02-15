@@ -18,7 +18,8 @@
 | [[Unreal]]            | 🛠️           |              | 🛠️        | 🛠️                |                        | 🛠️      |          | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
 | [[Marmoset]]          | ❌           | ❌           | ❌        | ❌                |                        |         |          | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)                               |
 
-
+<details>
+<summary>Additional info</summary>
 ¹ some apps only support string commands, some support passing functions & callbacks.
 
 ² ⚠️ Max maintains it's created menu on restart, inconsistent with other apps.
@@ -28,6 +29,7 @@
 ⁴ Support for labeled separators, depends on the stylesheet used. The default Qt one wont show this. But without any additional code, this works in e.g. Krita.
 
 ¹²³⁴⁵⁶⁷⁸⁹⁰
+</details>
 
 ### other features TODO 🛠️
 - checkbox, e.g. Krita
