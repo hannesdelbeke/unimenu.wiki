@@ -9,6 +9,18 @@ To view all default icons, you can use [Maya Icons 1.1.0](https://www.highend3d.
 Add your icons to the maya env, TODO instructions.
 Use the name of your icon.
 
+## custom menu attributes
+you can pass custom attributes in the kwargs attribute of the config
+see [autodesk maya docs](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html) for all attributes
+```
+label: my_label
+command: print("hi")
+kwargs:
+    allowOptionBoxes: 1
+    tearOff: 0
+```
+
+
 ---
 
 for developers, see [[DEV-Maya]]

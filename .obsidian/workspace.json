@@ -15,6 +15,7 @@
               "state": {
                 "file": "Home.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": false
               }
             }
@@ -35,6 +36,7 @@
               "state": {
                 "file": "menu-features/callback command.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": false
               }
             }
@@ -47,6 +49,7 @@
               "state": {
                 "file": "Home.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": false
               }
             }
@@ -59,6 +62,7 @@
               "state": {
                 "file": "other/Alternatives.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": false
               }
             }
@@ -71,6 +75,7 @@
               "state": {
                 "file": "Dev-docs/Architecture.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": false
               }
             }
@@ -83,6 +88,7 @@
               "state": {
                 "file": "_Sidebar.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": false
               }
             }
@@ -95,6 +101,7 @@
               "state": {
                 "file": "menu-features/features overview.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": false
               }
             }
@@ -107,6 +114,7 @@
               "state": {
                 "file": "Applications/Blender.md",
                 "mode": "preview",
+                "backlinks": true,
                 "source": true
               }
             }
@@ -119,6 +127,7 @@
               "state": {
                 "file": "menu-features/features overview.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": false
               }
             }
@@ -338,17 +347,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "83055766a1de11b3",
+  "active": "a40fde8f2157228a",
   "lastOpenFiles": [
     "menu-features/features overview.md",
+    "Applications/Maya.md",
+    "Home.md",
     "icons/ICON-Autodesk-3ds-Max.svg",
     "_Sidebar.md",
     "other/Alternatives.md",
-    "Applications/Maya.md",
     "Applications/Max.md",
     "Applications/_template.md",
     "Applications/Marmoset.md",
-    "Applications/Krita.md",
-    "Applications/Qt.md"
+    "Applications/Krita.md"
   ]
 }
