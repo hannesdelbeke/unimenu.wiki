@@ -274,7 +274,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -291,7 +291,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -314,7 +314,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "icons/ICON-Autodesk-3ds-Max.svg"
+                "file": "Home.md"
               }
             }
           },
