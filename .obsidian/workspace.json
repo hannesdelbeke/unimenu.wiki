@@ -203,7 +203,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "workflow.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
@@ -277,7 +277,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "workflow.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -294,7 +294,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "workflow.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -317,7 +317,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "workflow.md"
+                "file": "_Sidebar.md"
               }
             }
           },
@@ -349,15 +349,15 @@
   },
   "active": "a40fde8f2157228a",
   "lastOpenFiles": [
-    "_Sidebar.md",
     "_Footer.md",
+    "_Sidebar.md",
     "icons/ICON-Autodesk-3ds-Max.svg",
+    "menu-features/workflow.md",
     "Home.md",
     "Applications/Maya.md",
     "menu-features/features overview.md",
     "other/Alternatives.md",
     "Applications/Max.md",
-    "Applications/_template.md",
-    "Applications/Marmoset.md"
+    "Applications/_template.md"
   ]
 }
