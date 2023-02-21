@@ -1,5 +1,6 @@
 [[Home]]
 - [[features overview]]
+- [[workflow]]]
 
 **Applications**
 
