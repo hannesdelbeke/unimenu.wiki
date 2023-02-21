@@ -274,7 +274,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "icons/ICON-Autodesk-3ds-Max.svg",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -291,7 +291,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "icons/ICON-Autodesk-3ds-Max.svg",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -314,7 +314,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "icons/ICON-Autodesk-3ds-Max.svg"
               }
             }
           },
@@ -344,11 +344,11 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "83055766a1de11b3",
+  "active": "a40fde8f2157228a",
   "lastOpenFiles": [
+    "Home.md",
     "Applications/Maya.md",
     "menu-features/features overview.md",
-    "Home.md",
     "icons/ICON-Autodesk-3ds-Max.svg",
     "_Sidebar.md",
     "other/Alternatives.md",
