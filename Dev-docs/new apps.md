@@ -9,4 +9,6 @@ _DAZ_ Studio uses Qt Script which is very similar to JavaScript. see [API refer
 see https://github.com/hannesdelbeke/unimenu/issues/22
 
 ### Photoshop
-uses javascript (or python with COM)
+uses JavaScript (or python with COM, but that's hacky)
+
+see https://github.com/hannesdelbeke/unimenu/issues/27
