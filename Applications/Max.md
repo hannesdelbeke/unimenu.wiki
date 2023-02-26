@@ -1,0 +1,3 @@
+> [!WARNING] 
+> Be very careful when using or testing the `menuMan` API. It makes permanent changes to the menu database, and it is very easy to corrupt the menus. For example, if you "unRegister" the main menu bar, 3ds Max won't start. Before using this API, make a copy of the `..\UI\MaxStartUI.mnu` file so you can easily restore it if any problems arise. 
+> [source](https://help.autodesk.com/view/MAXDEV/2022/ENU/?guid=Max_Python_API_using_pymxs_pymxs_macroscripts_menus_html)

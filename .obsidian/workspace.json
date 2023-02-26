@@ -216,7 +216,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dev-docs/new apps.md",
+                "file": "Applications/Max.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
@@ -290,7 +290,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Dev-docs/new apps.md",
+                "file": "Applications/Max.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -307,7 +307,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Dev-docs/new apps.md",
+                "file": "Applications/Max.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -330,7 +330,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Dev-docs/new apps.md"
+                "file": "Applications/Max.md"
               }
             }
           },
@@ -362,8 +362,8 @@
   },
   "active": "7f3f5d5f74c44fb6",
   "lastOpenFiles": [
-    "_Sidebar.md",
     "Dev-docs/new apps.md",
+    "_Sidebar.md",
     "_Footer.md",
     "Home.md",
     "menu-features/workflow.md",
