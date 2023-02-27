@@ -3,7 +3,7 @@ Explain the basic architecture for people who want to contribute to the code.
 #### `unimenu.dccs._abstract.py`
 
 `MenuNode` class reads data from a config
-It represents a node in the menu hierachy.
+It represents a node in the menu hierarchy.
 
 `MenuNodeAbstract` inherits from `MenuNode`, and adds abstract logic to create a menu in an app, from the data loaded in `MenuNode`
 
