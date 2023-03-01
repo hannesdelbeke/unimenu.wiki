@@ -13,5 +13,8 @@ and [this](https://blender.stackexchange.com/questions/198528/how-can-i-add-cust
 ## tooltip
 - Blender [guidelines](https://wiki.blender.org/wiki/Human_Interface_Guidelines/Tooltips) on writing a good tooltip
 
+TODO
+- [ ] add docs url, blender supports right click -> online manual, [see](https://blender.stackexchange.com/questions/91377/adding-a-documentation-reference-for-a-custom-object-attribute)
+
 ---
 for developers, see [[DEV-Blender]]
