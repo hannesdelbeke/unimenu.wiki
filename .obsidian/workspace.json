@@ -242,7 +242,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Applications/DaVinci Resolve.md",
+                "file": "menu-features/features overview.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
@@ -316,7 +316,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Applications/DaVinci Resolve.md",
+                "file": "menu-features/features overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -333,7 +333,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Applications/DaVinci Resolve.md",
+                "file": "menu-features/features overview.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -356,7 +356,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Applications/DaVinci Resolve.md"
+                "file": "menu-features/features overview.md"
               }
             }
           },
@@ -373,8 +373,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -389,8 +388,10 @@
   },
   "active": "82da69f77fd083d7",
   "lastOpenFiles": [
+    "Applications/Maya.md",
+    "menu-features/features overview.md",
+    "Dev-docs/DEV-DaVinci Resolve.md",
     "Applications/Krita.md",
-    "Applications/DaVinci Resolve.md",
     "Applications/Blender.md",
     "Applications/Marmoset.md",
     "Applications/Unreal.md",
@@ -403,13 +404,11 @@
     "image/print all qt resources-1676464679534.jpeg",
     "WIP 🛠️Get started.md",
     "Home.md",
-    "menu-features/features overview.md",
     "Applications/Max.md",
     "_Sidebar.md",
     "_Footer.md",
     "menu-features/workflow.md",
     "icons/ICON-Autodesk-3ds-Max.svg",
-    "Applications/Maya.md",
     "other/Alternatives.md"
   ]
 }

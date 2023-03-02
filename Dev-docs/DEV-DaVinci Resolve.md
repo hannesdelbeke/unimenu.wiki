@@ -2,15 +2,13 @@
 > DaVinci doesn't work with UniMenu, despite using Qt. because there's currently no way to access any widgets AFAIK.
 
 ```python
-QtWidgets.QApplication.topLevelWidgets()  
-# []
+QtWidgets.QApplication.topLevelWidgets() # returns []
 ```
 
+## TODO investigate a fix
 [forum thread](https://forum.blackmagicdesign.com/viewtopic.php?t=153672&p=817925) with good info
 
-
 check Help menu > Documentation > Developer  
-  
 The following is the 'Sample Script Plugin.py' example:
 ```python
 # Sample Workflow Integration script  
