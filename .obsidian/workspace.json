@@ -235,9 +235,22 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "82da69f77fd083d7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Applications/DaVinci Resolve.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 17
+        "currentTab": 18
       }
     ],
     "direction": "vertical"
@@ -303,7 +316,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Applications/Krita.md",
+                "file": "Applications/DaVinci Resolve.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -320,7 +333,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Applications/Krita.md",
+                "file": "Applications/DaVinci Resolve.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -343,7 +356,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Applications/Krita.md"
+                "file": "Applications/DaVinci Resolve.md"
               }
             }
           },
@@ -360,7 +373,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -373,10 +387,11 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "7805b03668d8b865",
+  "active": "82da69f77fd083d7",
   "lastOpenFiles": [
-    "Applications/Blender.md",
     "Applications/Krita.md",
+    "Applications/DaVinci Resolve.md",
+    "Applications/Blender.md",
     "Applications/Marmoset.md",
     "Applications/Unreal.md",
     "Applications/_template.md",
