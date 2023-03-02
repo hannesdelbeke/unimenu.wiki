@@ -242,7 +242,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Home.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
@@ -316,7 +316,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -333,7 +333,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -356,7 +356,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "menu-features/features overview.md"
+                "file": "Home.md"
               }
             }
           },
@@ -388,8 +388,10 @@
   },
   "active": "82da69f77fd083d7",
   "lastOpenFiles": [
-    "Applications/Maya.md",
+    "Wiki contribute guide.md",
+    "Home.md",
     "menu-features/features overview.md",
+    "Applications/Maya.md",
     "Dev-docs/DEV-DaVinci Resolve.md",
     "Applications/Krita.md",
     "Applications/Blender.md",
@@ -400,10 +402,8 @@
     "Dev-docs/DEV-Maya.md",
     "Dev-docs/DEV-Blender.md",
     "Dev-docs/Architecture.md",
-    "Wiki contribute guide.md",
     "image/print all qt resources-1676464679534.jpeg",
     "WIP 🛠️Get started.md",
-    "Home.md",
     "Applications/Max.md",
     "_Sidebar.md",
     "_Footer.md",
