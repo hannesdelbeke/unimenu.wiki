@@ -13,8 +13,8 @@ Qt based apps
 | [[Maya]] Qt           | ✅           | ✅           | ✅        | ❔                | ✅                     | ✅      | ✅       | PySide2   |
 | [[Max]] Qt            | ✅           | ✅           | ✅        | ❔                | ✅                     | ✅      | ✅       | PySide2   |
 | [[Substance Painter]] | ❔           | ❔           | ❔        | ❔                | ✅                     | ❔      | ✅       | PySide2   |
-| [[Krita]] ³           | ✅           | ❌ ❔        | ✅        | ✅                | ✅                     | ✅      | ✅       | PyQt5     |
-| [[CryEngine]] ³       | ❔           | ❔           | ✅        | ❔                | ✅                     | ✅      | ✅       | PySide6   |
+| [[Krita]] ³           | ✅           | ❌ ❔        | ✅        | ⚠️⁵               | ✅                     | ✅      | ✅       | PyQt5     |
+| [[CryEngine]] ³       | ✅           | ❔           | ✅        | ❌                | ✅                     | ✅      | ✅       | PySide6   |
 
 Other supported UI frameworks
 | App         | native icons | custom icons | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
@@ -40,6 +40,7 @@ Dropped (in favor of Qt)
 > ³ Some Krita features should be doable with PyQt5 but don't work by default. They likely are disabled in the parent QT window. Not yet figured out how to enable e.g. tooltips or icons, and the default menu entries don't use them either.
 > 
 > ⁴ Support for labeled separators, depends on the stylesheet used. The default Qt one wont show this. But without any additional code, this works in e.g. Krita.
+> ⁵ labeled separators work in Krita, but don't look great.
 
 </details>
 
