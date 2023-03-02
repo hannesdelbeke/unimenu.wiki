@@ -6,18 +6,29 @@
 - ✅ Implemented
 - 🛠️ To implement
 
-| App                   | native icons | custom icons | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
-| --------------------- | ------------ | ------------ | --------- | ----------------- | ---------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------- |
-| [[Qt]]                | ✅           | ✅           | ✅        | ⚠️⁴               | ✅                     | ✅      | 🛠️       | any Qt                                                                                            |
-| [[Maya]] native             | ✅           | ✅           | ✅        | ✅                | ✅                     | ❌      | ✅       | PySide2 & native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html)  |
-| [[Maya]] Qt             | ✅           | ✅           | ✅        | ✅                | ✅                     | ❌      | ✅       | PySide2 & native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html)  |
-| [[Max]] Qt            | 🛠️           | ❔           | ✅        | ❌                | ❌                     | 🛠️      | 🛠️       | PySide2 & native menu                                                                             |
-| [[Max]] native²             | 🛠️           | ❔           | ✅        | ❌                | ❌                     | 🛠️      | 🛠️       | PySide2 & native menu                                                                             |
-| [[Substance Painter]] | ❔           | ❔           | ❔        | ❔                | ✅                     | ❔      | 🛠️       | PySide2                                                                                           |
-| [[Krita]] ³           | ✅           | ❌           | ✅        | ✅                | ✅                     | ✅      | 🛠️       | PyQt5                                                                                             |
-| [[Blender]]           | ✅           | 🛠️           | ✅        | ❌                | ✅                     | ✅      | 🛠️       | GHOST [Menu Operator](https://docs.blender.org/api/current/bpy.types.Menu.html)                   |
-| [[Unreal]]            | ✅           | 🛠️           | 🛠️        | 🛠️                | ❌                     | 🛠️      | 🛠️       | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
+Qt based apps
+| App                   | native icons | custom icons | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI |
+| --------------------- | ------------ | ------------ | --------- | ----------------- | ---------------------- | ------- | -------- | --------- |
+| [[Qt]]                | ✅           | ✅           | ✅        | ⚠️⁴               | ✅                     | ✅      | ✅       | any Qt    |
+| [[Maya]] Qt           | ✅           | ✅           | ✅        | ❔                | ✅                     | ✅      | ✅       | PySide2   |
+| [[Max]] Qt            | ✅           | ✅           | ✅        | ❔                | ✅                     | ✅      | ✅       | PySide2   |
+| [[Substance Painter]] | ❔           | ❔           | ❔        | ❔                | ✅                     | ❔      | ✅       | PySide2   |
+| [[Krita]] ³           | ✅           | ❌ ❔        | ✅        | ✅                | ✅                     | ✅      | ✅       | PyQt5     |
+| [[CryEngine]] ³       | ❔           | ❔           | ✅        | ❔                | ✅                     | ✅      | ✅       | PySide6   |
+
+Other supported UI frameworks
+| App         | native icons | custom icons | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                                         |
+| ----------- | ------------ | ------------ | --------- | ----------------- | ---------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------- |
+| [[Blender]] | ✅           | 🛠️           | ✅        | ❌                | ✅                     | ✅      | 🛠️       | GHOST [Menu Operator](https://docs.blender.org/api/current/bpy.types.Menu.html)                   |
+| [[Unreal]]  | ✅           | 🛠️           | 🛠️        | 🛠️                | ❌                     | 🛠️      | 🛠️       | Slate [ToolMenuEntry](https://docs.unrealengine.com/5.1/en-US/PythonAPI/class/ToolMenuEntry.html) |
 | [[Marmoset]]          | ❌           | ❌           | ❌        | ❌                | ✅                     | ❌      | 🛠️       | [UIWindow](https://marmoset.co/python/reference.html#mset.UIWindow)                               |
+
+Dropped (in favor of Qt)
+| App             | native icons | custom icons | Separator | Labeled separator | [[callback command]] ¹ | tooltip | teardown | native UI                                                                              |
+| --------------- | ------------ | ------------ | --------- | ----------------- | ---------------------- | ------- | -------- | -------------------------------------------------------------------------------------- |
+| [[Maya]] native | ✅           | ✅           | ✅        | ✅                | ✅                     | ❌      | ✅       | native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html) |
+| [[Max]] native² | 🛠️           | ❔           | ✅        | ❌                | ❌                     | 🛠️      | 🛠️       | native menu                                                                            |
+
 
 <details>
 <summary>Additional info ¹²³⁴⁵⁶⁷⁸⁹⁰</summary>
