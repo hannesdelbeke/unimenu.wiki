@@ -54,10 +54,9 @@ The core attributes are **label** and **command**
 
 ### other apps TODO 🛠️
 - see QT apps on [Wikipedia](https://en.wikipedia.org/wiki/Qt_(software)#:~:text=Applications%20using%20Qt,-See%20also%3A%20Category&text=Ableton%20Live,Crimson%20Edition%20driver%20tool%20application.)
-	- CryEngine
-	- ROBLOX studio
-- GODOT
-- Unity
+	- ROBLOX studio (lua, no python)
+- GODOT (no python on latest version)
+- Unity (c#, some form of python)
 - Photoshop, after effects, illustrator, …
 - Houdini
 - substance designer
