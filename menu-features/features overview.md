@@ -53,13 +53,13 @@ every menu item can have several attributes.
 The core attributes are **label** and **command**
 
 ### other apps TODO 🛠️
-- see QT apps on [Wikipedia](https://en.wikipedia.org/wiki/Qt_(software)#:~:text=Applications%20using%20Qt,-See%20also%3A%20Category&text=Ableton%20Live,Crimson%20Edition%20driver%20tool%20application.)
-	- ROBLOX studio (lua, no python)
+- ROBLOX studio (Lua, no python)
 - GODOT (no python on latest version)
-- Unity (c#, some form of python)
-- Photoshop, after effects, illustrator, …
+- Unity (mostly c#, but some form of python)
+- Photoshop, after effects, illustrator, … (python for COM, but JavaScript preferred)
 - Houdini
-- substance designer
+- substance designer (should just work, python & qt, test)
+- [Scribus](https://www.scribus.net/) , open source app to make pdfs, qt&python, [book](https://opensource.com/sites/default/files/ebooks/pythonscriptingwithscribus.pdf) on python in scribus
 
 # Attributes
 
