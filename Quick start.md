@@ -8,7 +8,8 @@ pip install unimenu
 Once installed, you can start making menus.
 
 #### 💻a. from a dict
-The dict is the most basic setup, but in production use Node classes instead.
+The dict is the most basic setup, and is mainly used to load configs.
+If you want to make a menu in code, use MenuNodes instead.
 Run this code sample to create a new menu from a dict : `my menu/test`
 ```python
 import unimenu
@@ -16,8 +17,8 @@ data = {"label":"my menu", "items": [{"label": "hi", "command": 'print("hi")'}]}
 unimenu.setup(data)
 ```
 
-#### 💻b. from classes
-The Node classes let you build a menu, and manipulate every part of your menu hierarchy.
+#### 💻b. from MenuNodes
+`unimenu.Node` lets you build and manipulate ever part of a menu hierarchy.
 When ready, you can call `setup()` to create the menu in the app.
 Or maybe you don't want to make a menu, but just load the data in a custom tool with `my_root_node.all_command_nodes`, or just get the name `node.label`
 
@@ -30,7 +31,8 @@ menu.setup()  # setup the menu in the app, parented by default to the main menu 
 ```
 
 #### 📝c. from configs
-A config can be of type YAML or JSON, the `load_config` method will autodetect the type
+A config can be of type YAML or JSON, the `load_config` method will autodetect the type.
+`unimenu.setup` auto detects when you parse a config of YAML or JSON. Or load a custom config type in a dict, and create the menu from that dict.
 ```yaml
 items:
   - label: my menu
@@ -58,21 +60,6 @@ import unimenu
 # import all tools from the cool_tools folder
 unimenu.setup_module("cool_tools", function_name="show"")  
 ```
-
-
-
-> [!TODO]
-> TODO parent through parent kwarg / config
-> ```python
-> import unimenu
-> 
-> menu = unimenu.Node(label="my menu")  
-> item = unimenu.Node(label="print hi", 
->                     command='print("hi")',
->                     parent_path="UNIMENU_MT_my_menu")  
-> menu.setup()  # setup the menu
-> ```
-
 
 ## menu attributes
 So you now know how to make a basic menu. But what else can you do with a config or a MenuNode?
@@ -109,3 +96,17 @@ node.data = {}
 node.data["category"] = "animation"
 node.data["tag"] = "3D"
 ```
+
+## TODO
+> [!TODO]
+> TODO parent through parent kwarg / config
+> ```python
+> import unimenu
+> 
+> menu = unimenu.Node(label="my menu")  
+> item = unimenu.Node(label="print hi", 
+>                     command='print("hi")',
+>                     parent_path="UNIMENU_MT_my_menu")  
+> menu.setup()  # setup the menu
+> ```
+

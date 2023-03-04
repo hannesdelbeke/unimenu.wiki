@@ -268,7 +268,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Quick start.md",
+                "file": "Wiki contribute guide.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
@@ -342,7 +342,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Quick start.md",
+                "file": "Wiki contribute guide.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -359,7 +359,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Quick start.md",
+                "file": "Wiki contribute guide.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -382,7 +382,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Quick start.md"
+                "file": "Wiki contribute guide.md"
               }
             }
           },
@@ -414,8 +414,8 @@
   },
   "active": "309de45be05836e8",
   "lastOpenFiles": [
-    "Home.md",
     "Quick start.md",
+    "Home.md",
     "_Sidebar-test.md",
     "image/print all qt resources-1676464679534.jpeg",
     "WIP 🛠️Get started.md",
