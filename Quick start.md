@@ -76,3 +76,34 @@ unimenu.setup_module("cool_tools", function_name="show"")
 
 ## menu attributes
 So you now know how to make a basic menu. But what else can you do with a config or a MenuNode?
+
+A node and a config follow the same structure. e.g.
+```python
+item = unimenu.Node(label="print hi", command='print("hi")')
+```
+is the same as
+```yaml
+- label: print hi
+  command: print("hi")
+```
+
+accessing data is also very similar
+```
+item.label
+```
+
+
+A node can have
+- label
+- command
+- icon
+- tooltip
+- separator
+- kwargs: custom data passed to the creation of the menu node in the app. e.g. to pass additional kwargs to [menuItem](https://download.autodesk.com/us/maya/2011help/Commands/menuItem.html) in Maya, or [QAction](https://doc.qt.io/qt-6/qaction.html) in Qt
+- data: custom data added to the node, e.g. for tags or categories. 
+  It's recommended to use a dict, so you can add more than 1 custom data entry. e.g.
+```python
+node.data = {}
+node.data["category"] = "animation"
+node.data["tag"] = "3D"
+```
