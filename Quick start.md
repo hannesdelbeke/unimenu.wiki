@@ -88,17 +88,19 @@ is the same as
 ```
 
 accessing data is also very similar
+```python
+label = item.label  # get label from a menunode
+label = config.get("label")  # get label from a config dict
 ```
-item.label
-```
-
 
 A node can have
 - label
+- id: a UNIQUE id
 - command
 - icon
 - tooltip
 - separator
+- parent_path: the parent to create the menu under
 - kwargs: custom data passed to the creation of the menu node in the app. e.g. to pass additional kwargs to [menuItem](https://download.autodesk.com/us/maya/2011help/Commands/menuItem.html) in Maya, or [QAction](https://doc.qt.io/qt-6/qaction.html) in Qt
 - data: custom data added to the node, e.g. for tags or categories. 
   It's recommended to use a dict, so you can add more than 1 custom data entry. e.g.
