@@ -45,18 +45,21 @@ unimenu.setup("path/to/config.yaml")
 ```
 
 #### 📂d. from a folder/python module
-UniMenu can create a menu from a bunch of tools in a folder.
-This way you can just add new scripts to a folder without having to update a menu.
-This can save time, but might not give you as much control as a config or classes.
+UniMenu can automatically create a menu from a folder with python files.
+Great for a folder full of tools that need launching when clicking a button.
+This can save time, but gives less control as a config or a menu from classes.
 
 > [!TODO]
 > (not yet supported) You can always load the folder in a node-tree and then manipulate the nodes.
+
+1.  Ensure the folder is [importable](https://docs.python.org/3/tutorial/modules.html#the-module-search-path) as a module (your module should be in the `sys.path` & contain an `__init__` file)
+2.  Create a method in all submodules with the same name, e.g. `def show()`
 
 The folder needs to be a python module, importable from PATH & have an `__init__` file
 ```python
 import unimenu
 # import all tools from the cool_tools folder
-unimenu.setup_module("cool_tools", function_name="run")  
+unimenu.setup_module("cool_tools", function_name="show"")  
 ```
 
 
