@@ -255,7 +255,20 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "WIP 🛠️Get started.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "309de45be05836e8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Quick start.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
@@ -263,7 +276,7 @@
             }
           }
         ],
-        "currentTab": 19
+        "currentTab": 20
       }
     ],
     "direction": "vertical"
@@ -329,7 +342,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Quick start.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -346,7 +359,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "menu-features/features overview.md",
+                "file": "Quick start.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -369,7 +382,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "menu-features/features overview.md"
+                "file": "Quick start.md"
               }
             }
           },
@@ -399,26 +412,28 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "d6385c489879cb4a",
+  "active": "309de45be05836e8",
   "lastOpenFiles": [
-    "other/Alternatives.md",
+    "WIP 🛠️Get started.md",
+    "Quick start.md",
+    "Dev-docs/Architecture.md",
+    "Dev-docs/DEV-DaVinci Resolve.md",
+    "Applications/Blender.md",
+    "Applications/_wiki-template.md",
+    "Applications/Substance Painter.md",
+    "Dev-docs/DEV-Maya.md",
+    "Dev-docs/new apps.md",
     "Dev-docs/source2.md",
     "menu-features/features overview.md",
+    "other/Alternatives.md",
     "Home.md",
     "Wiki contribute guide.md",
     "Applications/Maya.md",
-    "Dev-docs/DEV-DaVinci Resolve.md",
     "Applications/Krita.md",
-    "Applications/Blender.md",
     "Applications/Marmoset.md",
     "Applications/Unreal.md",
-    "Applications/_template.md",
-    "Dev-docs/new apps.md",
-    "Dev-docs/DEV-Maya.md",
     "Dev-docs/DEV-Blender.md",
-    "Dev-docs/Architecture.md",
     "image/print all qt resources-1676464679534.jpeg",
-    "WIP 🛠️Get started.md",
     "Applications/Max.md",
     "_Sidebar.md",
     "_Footer.md",
