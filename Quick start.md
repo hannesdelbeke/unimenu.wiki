@@ -7,15 +7,19 @@ pip install unimenu
 ### 2. Create menu 
 Once installed, you can start making menus.
 
-#### 🧑‍💻a. from a dict
-run this code sample to create a new menu from a dict : `my menu/test`
+#### 💻a. from a dict
+The dict is the most basic setup, but in production use Node classes instead.
+Run this code sample to create a new menu from a dict : `my menu/test`
 ```python
 import unimenu
 data = {"label":"my menu", "items": [{"label": "hi","command": 'print("hi")'}]}
 unimenu.setup(data)
 ```
 
-#### 🧑‍💻b. from classes
+#### 💻b. from classes
+The Node classes let you build a menu, and manipulate every part of your menu hierarchy.
+When ready, you can call `setup()` to create the menu in the app.
+Or maybe you don't want to make a menu, but just load the data in a custom tool with `my_root_node.all_command_nodes`, or just get the name `node.label`
 
 ```python
 import unimenu
