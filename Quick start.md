@@ -47,10 +47,7 @@ unimenu.setup("path/to/config.yaml")
 #### 📂d. from a folder/python module
 UniMenu can automatically create a menu from a folder with python files.
 Great for a folder full of tools that need launching when clicking a button.
-This can save time, but gives less control as a config or a menu from classes.
-
-> [!TODO]
-> (not yet supported) You can always load the folder in a node-tree and then manipulate the nodes.
+This can save time, but gives less control as a config or a menu from classes. But you could load the folder in a node-tree with `unimenu.load_module()` and then manipulate the nodes.
 
 1.  Ensure the folder is [importable](https://docs.python.org/3/tutorial/modules.html#the-module-search-path) as a module (your module should be in the `sys.path` & contain an `__init__` file)
 2.  Create a method in all submodules with the same name, e.g. `def show()`
@@ -65,7 +62,7 @@ unimenu.setup_module("cool_tools", function_name="show"")
 
 
 > [!TODO]
-> TODO parent through parent kwarg
+> TODO parent through parent kwarg / config
 > ```python
 > import unimenu
 > 
@@ -75,3 +72,7 @@ unimenu.setup_module("cool_tools", function_name="show"")
 >                     parent_path="UNIMENU_MT_my_menu")  
 > menu.setup()  # setup the menu
 > ```
+
+
+## menu attributes
+So you now know how to make a basic menu. But what else can you do with a config or a MenuNode?
