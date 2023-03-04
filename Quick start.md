@@ -12,7 +12,7 @@ The dict is the most basic setup, but in production use Node classes instead.
 Run this code sample to create a new menu from a dict : `my menu/test`
 ```python
 import unimenu
-data = {"label":"my menu", "items": [{"label": "hi","command": 'print("hi")'}]}
+data = {"label":"my menu", "items": [{"label": "hi", "command": 'print("hi")'}]}
 unimenu.setup(data)
 ```
 
@@ -44,26 +44,31 @@ import unimenu
 unimenu.setup("path/to/config.yaml")
 ```
 
-#### 📂d. from a folder
+#### 📂d. from a folder/python module
 UniMenu can create a menu from a bunch of tools in a folder.
 This way you can just add new scripts to a folder without having to update a menu.
-This can save time, but might not give you as much control.
+This can save time, but might not give you as much control as a config or classes.
 
+> [!TODO]
+> (not yet supported) You can always load the folder in a node-tree and then manipulate the nodes.
 
-
-
-
-
-
-
----
-TODO parent through parent kwarg
+The folder needs to be a python module, importable from PATH & have an `__init__` file
 ```python
 import unimenu
-
-menu = unimenu.Node(label="my menu")  
-item = unimenu.Node(label="print hi", 
-                    command='print("hi")',
-                    parent_path="UNIMENU_MT_my_menu")  
-menu.setup()  # setup the menu
+# import all tools from the cool_tools folder
+unimenu.setup_module("cool_tools", function_name="run")  
 ```
+
+
+
+> [!TODO]
+> TODO parent through parent kwarg
+> ```python
+> import unimenu
+> 
+> menu = unimenu.Node(label="my menu")  
+> item = unimenu.Node(label="print hi", 
+>                     command='print("hi")',
+>                     parent_path="UNIMENU_MT_my_menu")  
+> menu.setup()  # setup the menu
+> ```
