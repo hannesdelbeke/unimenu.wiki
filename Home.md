@@ -29,4 +29,4 @@ The modularity of UniMenu allows you to adapt your menus based on context. E.g. 
 Developed as a pure Python module to avoid any compiling, and just plug & play!
 
 ## 🚀Get started! 
-To learn more about implementing, checkout the [[features overview]]
+To learn more about implementing, checkout the [[features overview]] or the [[Quick start]]
