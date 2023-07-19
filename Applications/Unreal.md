@@ -3,15 +3,16 @@ load UniMenu on startup with [init_unreal.py](https://docs.unrealengine.com/4.2
 
 ## Icons
 ## default icons
+
+`style_names` can be found here `...\Engine\Source\Editor\EditorStyle\Private\SlateEditorStyle.cpp` - look for the name here
 ```
-# 
-# 
-# style_names can be found here ...\Engine\Source\Editor\EditorStyle\Private\SlateEditorStyle.cpp - look for the name here
 # e.g. Set( "BlueprintEditor.AddNewMacroDeclaration", new IMAGE_BRUSH( "Icons/icon_Blueprint_AddMacro_40px", Icon40x40) );
 #            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^         <--         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 entry.set_icon("EditorStyle", style_name=self.icon)
 ```
-We support this, but unclear how.
+We support this, but unclear how. 
+- [ ] todo add sample
+
 No documentation on unreal docs for [unreal.ToolMenuEntry.add_icon()](https://docs.unrealengine.com/5.0/en-US/PythonAPI/class/ToolMenuEntryExtensions.html)
 Believe it relates too [ScriptSlateIcon](https://docs.unrealengine.com/4.26/en-US/PythonAPI/class/ScriptSlateIcon.html)
 Discussing on the [forum](https://forums.unrealengine.com/t/set-icon-how-to-use-python/627847/2)
