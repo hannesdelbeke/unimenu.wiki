@@ -14,6 +14,8 @@ while it.hasNext():
         print(name)
 ```
 
+krita has an icon browser build in the python dev tools
+
 default qt icons are also available, see [[Qt]]
 **TODO** figure out and add instructions how to add custom icons
 
