@@ -1,6 +1,16 @@
 ## startup  
 load UniMenu on startup with [init_unreal.py](https://docs.unrealengine.com/4.27/en-US/ProductionPipelines/ScriptingAndAutomation/Python/#theinit_unreal.pyfile)
 
+## parent menus
+to parent your menu to the main menu:
+```
+parent_path = "LevelEditor.MainMenu"
+```
+to parent your menu to the context menu: (this might error if you haven't yet opened the context menu on asset right click)
+```
+parent_path = "ContentBrowser.AssetContextMenu"
+```
+
 ## Icons
 ## default icons
 
