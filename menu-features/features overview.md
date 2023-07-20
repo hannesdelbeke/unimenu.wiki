@@ -59,7 +59,7 @@ The core attributes are **label** and **command**
 - Photoshop, after effects, illustrator, … (python for COM, but JavaScript preferred)
 - Houdini
 - substance designer (should just work, python & qt, test)
-- [Scribus](https://www.scribus.net/) , open source app to make pdfs, qt&python, [book](https://opensource.com/sites/default/files/ebooks/pythonscriptingwithscribus.pdf) on python in scribus
+- [Scribus](https://www.scribus.net/) , open source app to make pdfs, qt & python, [book](https://opensource.com/sites/default/files/ebooks/pythonscriptingwithscribus.pdf) on python in scribus
 
 # Attributes
 
@@ -67,11 +67,14 @@ The core attributes are **label** and **command**
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | command          | the action to run when clicking the item                                                                                                              |
 | label            | the label displayed in the menu for this item. (Don't confuse label with name)                                                                        |
-| name             | the name used in the code or by the app for this item. Often required to be unique so be carefull !                                                   |
+| id               | the name used in the code or by the app for this item. Often required to be unique so be carefull !                                                   |
 | icon             | name of the icon, or path to the icon, an icon next to the menu entry TODO do we support QIcons?                                                      |
 | separator        | if set to a non False value, this item will be treated as a separator. Some apps support labeled separators                                           |
 | items = children | the child nodes of a menu or submenu.                                                                                                                 |
 | parent_path      | Only set in config for the root node. Controls where & how your menu is parented too. Behaviour can differ between apps, depending on implementation! |
+| tooltip          | text shown when hovering over the menu                                                                                                                |
+| kwargs           | custom kwargs passed to the app menu node. e.g. unreal menu section or qt widget kwargs                                                                     |
+| data             | custom data stored in the unimenu menu node instance. to support custom solutions. not used by unimenu                                                                                                                                                      |
 
 ## Config
 This sample shows of all attributes in use. Checkout the samples in the UniMenu repo for more configs.
