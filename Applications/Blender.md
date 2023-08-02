@@ -7,8 +7,10 @@ load on startup with a script in the [startup folder](https://docs.blender.org/
 2. use these names in UniMenu. (see [sample yaml](https://github.com/hannesdelbeke/unimenu/blob/main/samples/menu_config_blender.yaml))
 
 #### custom icons
-**untested** [info](https://blender.stackexchange.com/questions/32335/how-to-implement-custom-icons-for-my-script-addon) on custom icons
-and [this](https://blender.stackexchange.com/questions/198528/how-can-i-add-custom-icon-for-my-operators-in-a-specific-addon) too
+`icon` can take 
+- a default icon name
+- a string or pathlib path
+- an icon ID integer
 
 ## tooltip
 - Blender [guidelines](https://wiki.blender.org/wiki/Human_Interface_Guidelines/Tooltips) on writing a good tooltip
