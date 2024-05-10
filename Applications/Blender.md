@@ -1,5 +1,7 @@
 ## startup  
-load on startup with a script in the [startup folder](https://docs.blender.org/manual/en/dev/advanced/blender_directory_layout.html#path-layout)
+To automate menu creation on startup, you can:
+- run a script on startup from the [startup folder](https://docs.blender.org/manual/en/dev/advanced/blender_directory_layout.html#path-layout) `./scripts/startup/*.py`
+- create an add-on to auto run on menu creation on startup when the add-on is loaded. (recommended way for cleaner environment management)
 
 ### icon
 #### default icons
