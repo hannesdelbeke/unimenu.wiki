@@ -20,9 +20,5 @@ see the blender [docs on custom icons](https://docs.blender.org/api/current/bpy.
 - Blender [guidelines](https://wiki.blender.org/wiki/Human_Interface_Guidelines/Tooltips) on writing a good tooltip
 
 
-
-# TODO
-- [ ] add docs url, blender supports right click -> online manual, [see](https://blender.stackexchange.com/questions/91377/adding-a-documentation-reference-for-a-custom-object-attribute)
-
 ---
 for developers, see [[DEV-Blender]]
