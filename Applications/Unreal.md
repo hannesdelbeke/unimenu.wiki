@@ -1,5 +1,7 @@
 ## startup  
 load UniMenu on startup with [init_unreal.py](https://docs.unrealengine.com/4.27/en-US/ProductionPipelines/ScriptingAndAutomation/Python/#theinit_unreal.pyfile)
+- either in your project
+- or a better way. in your plugin `content/python` folder
 
 ## parent menus
 to parent your menu to the main menu, or the tools menu:
