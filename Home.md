@@ -1,1 +1,3 @@
-To learn more about implementing, checkout the [features overview](https://github.com/hannesdelbeke/unimenu/wiki/features-overview) or the [Quick start](https://github.com/hannesdelbeke/unimenu/wiki/Quick-start)
+- Read why I made this in [[Use case]]
+- To learn more about implementing, checkout the [features overview](https://github.com/hannesdelbeke/unimenu/wiki/features-overview) or the [Quick start](https://github.com/hannesdelbeke/unimenu/wiki/Quick-start)
+- Or find your app in the sidebar
