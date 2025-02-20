@@ -1,6 +1,8 @@
 [[Home]]
 - [[features overview]]
 - [[workflow]]
+- [[Quick start]]
+- [[Use case]]
 
 **Applications**
 
