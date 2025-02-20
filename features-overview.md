@@ -29,10 +29,6 @@ Dropped (in favor of Qt)
 | [[Maya]] native | ✅           | ✅           | ✅        | ✅                | ✅                     | ❌      | ✅       | native [menu](https://download.autodesk.com/us/maya/2010help/CommandsPython/menu.html) |
 | [[Max]] native² | 🛠️           | ❔           | ✅        | ❌                | ❌                     | 🛠️      | 🛠️       | native menu                                                                            |
 
-
-<details>
-<summary>Additional info ¹²³⁴⁵⁶⁷⁸⁹⁰</summary>
-
 > ¹ some apps only support string commands, some support passing functions & callbacks.
 > 
 > ² ⚠️ Max maintains it's created menu on restart, inconsistent with other apps.
@@ -41,8 +37,6 @@ Dropped (in favor of Qt)
 > 
 > ⁴ Support for labeled separators, depends on the stylesheet used. The default Qt one wont show this. But without any additional code, this works in e.g. Krita.
 > ⁵ labeled separators work but don't look great.
-
-</details>
 
 ### other features TODO 🛠️
 - checkbox, e.g. Krita
